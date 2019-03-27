@@ -1,19 +1,32 @@
 # Getting started with ESP32 and the Arduino IDE
 
-### 1. Install the software
+## Install the software
 
-Download and install the Arduino IDE:
+1. Download and install the Arduino IDE:
 
 https://www.arduino.cc/en/main/software
 
-### 2. Add the board manager
+## Add the ESP32 to the board manager
 
-Open the preference window from the Arduino IDE. Go to **File > Preferences**.
+2. Open the preference window from the Arduino IDE. Go to **File > Preferences**.
 
 ![Arduino IDE Preferences](https://github.com/kreier/ESP32/blob/master/pic/ArduinoIDE_1.png)
 
-Enter **https://dl.espressif.com/dl/package_esp32_index.json** into the “Additional Board Manager URLs” field as shown in the figure below. Then, click the “OK” button:
+3. Enter **https://dl.espressif.com/dl/package_esp32_index.json** into the “Additional Board Manager URLs” field as shown in the figure below. Then, click the “OK” button:
 
 ![Arduino IDE Additional Boards Manager](https://github.com/kreier/ESP32/blob/master/pic/ArduinoIDE_2.png)
+
+4. Open the boards manager. Go to **Tools > Board > Boards Manager...**
+
+![Arduino IDE Access Boards Manager](https://github.com/kreier/ESP32/blob/master/pic/ArduinoIDE_3.png)
+
+5. Search for ESP32 and press install button for the “**ESP32 by Espressif Systems**“:
+
+![Arduino IDE Install Board](https://github.com/kreier/ESP32/blob/master/pic/ArduinoIDE_4.png)
+
+After a few seconds the installation should be finished.
+
+## Test the installation - Blink
+
 
 You can follow this video as well: https://www.youtube.com/watch?v=mBaS3YnqDaU
